@@ -1,0 +1,14 @@
+.git/
+.github/
+.gitignore
+.idea/
+.DS_Store
+.venv/
+venv/
+.pytest_cache/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+tests/
+train_model.py
