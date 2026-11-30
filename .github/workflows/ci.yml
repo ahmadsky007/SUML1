@@ -33,7 +33,10 @@ jobs:
 
       - name: Build Docker image
         run: |
-          docker build \
+          docker buildx build \
+            --load \
+            --provenance=false \
+            --sbom=false \
             --label "org.opencontainers.image.source=https://github.com/${GITHUB_REPOSITORY}" \
             -t "${IMAGE_NAME}:latest" \
             -t "${IMAGE_NAME}:${GITHUB_SHA::7}" \
