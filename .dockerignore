@@ -12,3 +12,7 @@ venv/
 **/*.pyd
 tests/
 train_model.py
+mlflow.db
+mlflow.db-*
+mlartifacts/
+mlruns/
